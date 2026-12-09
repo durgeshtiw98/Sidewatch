@@ -1,0 +1,14 @@
+{
+  "vehicle_length_m": 8.0,
+  "vehicle_width_m": 2.5,
+  "max_ego_age_s": 0.2,
+  "track_timeout_s": 0.7,
+  "association_gate_m": 2.5,
+  "velocity_alpha": 0.6,
+  "min_confidence": 0.35,
+  "horizon_s": 8.0,
+  "critical_s": 1.5,
+  "warning_s": 3.0,
+  "caution_s": 5.0,
+  "pedestrian_margin_s": 0.5
+}

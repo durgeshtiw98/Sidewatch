@@ -1,0 +1,3 @@
+# Optional Waymo fixture tests; no detector weights or TensorFlow required.
+pyarrow>=15
+opencv-python>=4.8

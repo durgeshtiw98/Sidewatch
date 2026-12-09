@@ -1,0 +1,7 @@
+{
+  "name": "sidewatch-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dependency manifest for the locally vendored Chart.js dashboard library",
+  "dependencies": {"chart.js": "4.5.1"}
+}

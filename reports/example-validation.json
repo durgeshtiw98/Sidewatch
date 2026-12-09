@@ -1,0 +1,758 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-09T08:24:52.853115+00:00",
+  "success": true,
+  "require_all_tests": true,
+  "source_unchanged_during_run": true,
+  "source_fingerprint": {
+    "sha256": "36e3b84b3849844eeb77f26c3d4d6e7d54a7fb5b6a6ea31d74821d7e89d090b3",
+    "files": {
+      "blindspot/__init__.py": "f559e28c68f1beb1a4bce2159e007db9d7a45f8bf3baf1d2ed117e3979ddae1e",
+      "blindspot/algorithms.py": "be5d4ebbed2690eaa26540ad9cdf27d33df9f2d28083bcb8759fb0974309389a",
+      "blindspot/backends.py": "0857ea037b188f5a31172710cd593ba4e372967f2e0b460c831ab8c1df18351e",
+      "blindspot/benchmark.py": "573b66a91aa71454dfbeb1b99231b171de53936d883d79bd936ac61ddb92b233",
+      "blindspot/calibrate.py": "1e0495c2c659842826f1a702aa0c0a5e8db3ec95d5ea71e636c74ea8dfeb0adc",
+      "blindspot/camera.py": "6a33f13d74e33cefd6408e1137250f8fb8c9ca150ba60941836bd26f05c0c487",
+      "blindspot/config.py": "198340502ac05def750ef94e75607a1822cf57935baebe02459cabe79d222931",
+      "blindspot/dashboard.py": "e5a895ac382ef982b38f6e6741a2f1c150eb3ee05887c18d1ce3b8ccc845c81b",
+      "blindspot/evaluation.py": "a0ffe728e14c463f834f1aaa8ce3a50d42a8d37e8ad1fdb703bf4a25e6029a4e",
+      "blindspot/geometry.py": "96503969299a5c159c5412d3641dff210c788a4c0a8df263c05aedb35666e2d7",
+      "blindspot/native.py": "ff3cf36cdbb4839d8014e029aec784b3b5b8f0944e13bb4ed2f4dc922feed972",
+      "blindspot/pipeline.py": "8944df1e60a2fe670a2c026f8ce39e938e0f7f8790a83084e77d44d4af375728",
+      "blindspot/replay.py": "98a66af46bb9ed84cb2a5df6e64af296b142b83302bcfaa48091d6adcf102155",
+      "blindspot/ros_common.py": "360453df1c2c2a75a2f777a285c42b97ec4540a5e797c4c359dcb7a5971cb92f",
+      "blindspot/ros_nodes.py": "535ee0b9f05d3d15d98b3667039d003f1bcd7c01840a97be5a346a9dc8ee0554",
+      "blindspot/rosbag.py": "1382d0ae7819664516cf6b5808894d557c4014866c86b29e468c8919b015bd0d",
+      "blindspot/synthetic.py": "b270ec5e1a3be3dcb1e7d50dbf722b02dda2147e93541b9f6e5f258a0e3e4671",
+      "blindspot/types.py": "6510aaaef0fcc53b750e88caaae44413d1b0c99a5f629218055f0460beb3432f",
+      "blindspot/validate.py": "9aba1ae354c7e94772921d80d0b44c0c8acda318cd4f4a421428dd8af8803bff",
+      "blindspot/waymo.py": "89af7d7c5b167fc5b8c473db8a86af9c7ec96984f9a38a0e04dbcf05d3b659a8",
+      "config/pipeline.json": "de3785eb8265218eee68a984ba28384d8b45c09ab388d14330288fc68a433a7b",
+      "dashboard/dist/assets/app.js": "5a6736704b74ba8f89a43c90fb04f1649c378081499b772672f86b4932296c48",
+      "dashboard/dist/assets/styles.css": "8032fae721dae3407c85b7c4d7c6abdb9fe642a6d37f8cc15202e5a989aca17f",
+      "dashboard/dist/assets/vendor/chart.umd.min.js": "48444a82d4edcb5bec0f1965faacdde18d9c17db3063d042abada2f705c9f54a",
+      "dashboard/dist/index.html": "4d39513a8d32b3afa33437603062b909a47d1621d2c8dd19cc3b93f5fcd20d14",
+      "examples/calibration-points.json": "669f2583543ca8c8bef4666c1c340fcc4b2384eb2dc2202b4ea7e95436c6c9a8",
+      "examples/rosbag-manifest.template.json": "ce85a3b9da9ec8614afcc50d9c3cefaa4b2e32084a2d7ca90bc6662121066da8",
+      "examples/stress-100k.json": "0c4b84571680839f5efee2edffb1c063c68587aa7d9aaba90ed8c61dc4c39c1a",
+      "examples/synthetic.json": "b64d83ecbfa0017b9762860f0d1e07c80e98744a8a55bee05e44508a2a7736c3",
+      "launch/pipeline.launch.py": "3576122efa0f7b0bcfd1ae450718b8c52ca6513ad14d55eeea043cf3a50f164f",
+      "native/CMakeLists.txt": "154c324e36021f50d01ab950db0b64129279758f20dcd8022b3a41208e0257ed",
+      "native/include/blindspot/c_api.h": "28752b6dc986b2b07f9b7e289607c8361d500605437498f93e54f83436726b96",
+      "native/include/blindspot/core.hpp": "f6386f18e5625b7fa92b012ce02d3e579e2544107352d997ba2de7f7b920e02b",
+      "native/src/c_api.cpp": "9d3db7f38ada5120c7d627a3add173374ed81a3002710feb51c7b50895865805",
+      "native/src/core.cpp": "45d7ccaf84935d24f5b8b8c6b88224cc99165e02600fb7b7d3e7bfeeab28abab",
+      "native/tests/core_tests.cpp": "c0ba9cd171d746c3b0de560f1ae7ff482cd87be0048c5d66e548318cfb615f44",
+      "package.xml": "157af372ca4a0b8e251ca51f166231c175c1fe9936b7744f7090f5cf71f8ca6e",
+      "pyproject.toml": "12aefeb4d81f74f0e41e9adaf654eac2f1ec2ddb793762eeb69c3bb73104484b",
+      "requirements-build.txt": "370c3db099e2ab0237a2a2ba877becee59f30cf092df79168bd57154da353dfb",
+      "requirements-camera.txt": "b96ee7e0b845f2ac7277191d1a659d5bb917f9346d13c293850874925e3748ea",
+      "requirements-test.txt": "6b348fb2505574eb3fa2fd5a526e4580f42c3e502d7681c8a2c19797002b1e7a",
+      "requirements-waymo.txt": "79baa1bddbc238c9c0eb35f5c2a4603fd15dfeab2f4dc4671f23ca6d0c09c072",
+      "setup.cfg": "f30df992629ad2f6505fb47949cf4045d8f7bb722199b882754a01abe591710e",
+      "setup.py": "5b2cf7fd1d55f3b2ebd189b1689a0e5f2baa61cad32b1a4632a6fdef65423d0c",
+      "tests/test_adapters.py": "06a8ee293ddf804ac433c302e72ffdf87d2f63af75c0d3eff54d8998f9b90e69",
+      "tests/test_algorithms.py": "37904a4a9e1c1fb44d97ed00dc235f1f25204b8f54d900fd3b85a78408533433",
+      "tests/test_evaluation.py": "d31fc9c1248e4e30846ab70f76a722ae626889f2d017bd0a879b446742bf901b",
+      "tests/test_native.py": "bcf858ceb762020c401a1d80e9c295174fe64e7d4c578f79804dbc0566e8509e",
+      "tests/test_pipeline.py": "1f8f455c8991569d771407a0d0c3b6b3a9b1d71ba3d6724914c4168e00770fe9",
+      "tests/test_robustness.py": "93af90369de092c12522787b9f915b24296f100eb3a96bc5fcaa5bd3eea72fec",
+      "tests/test_rosbag_contract.py": "39b2f4c12b443e60a3442fae1503976ff7d29ea5502faf01c4aea116dff840e7",
+      "tests/test_validation_report.py": "46eed5e925b73647b569e53fa95df92d45975d1b9540d7c975beaf8259c2b7a7",
+      "tests/test_waymo.py": "882b0ce23c906ae32b892ef1a82413afd90783165adfa10f524f60cd56267a69"
+    }
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "packages": {
+      "pyarrow": "24.0.0",
+      "opencv-python": "4.13.0.92",
+      "opencv-python-headless": null,
+      "numpy": "1.26.4",
+      "ultralytics": null
+    }
+  },
+  "test_results": {
+    "discovered_test_cases": 107,
+    "passed": 107,
+    "failed": 0,
+    "error": 0,
+    "skipped": 0,
+    "expected_failure": 0,
+    "unexpected_success": 0,
+    "suite_successful": true,
+    "tests": [
+      {
+        "id": "test_adapters.CalibrationTests.test_degenerate_calibration_rejected",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_adapters.CalibrationTests.test_fit_measured_correspondences",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_adapters.CameraTests.test_classifier_mapping",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_adapters.CameraTests.test_detector_adapter_projection_and_truncation",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_adapters.CameraTests.test_missing_weights_fail_before_optional_import",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_adapters.OdometryTests.test_bad_frames_quaternion_and_timestamp",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_adapters.OdometryTests.test_timestamp_heading_and_reverse_speed",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_algorithms.AlgorithmTests.test_all_algorithms_require_motion_observations_and_fresh_ego",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_algorithms.AlgorithmTests.test_dashboard_contains_actual_algorithm_outputs_with_shared_inputs",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_algorithms.AlgorithmTests.test_fusion_and_algorithm_selection_are_independent",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_algorithms.AlgorithmTests.test_immediate_occupancy_is_zero_for_every_algorithm",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_algorithms.AlgorithmTests.test_invalid_algorithm_cannot_silently_fall_back",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_algorithms.AlgorithmTests.test_offline_replay_records_the_selected_algorithm",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_algorithms.AlgorithmTests.test_radial_baseline_can_warn_on_a_geometric_near_miss",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_algorithms.AlgorithmTests.test_radial_horizon_is_enforced",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_algorithms.AlgorithmTests.test_radial_matches_analytical_head_on_clearance_time",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_algorithms.AlgorithmTests.test_radial_rejects_invalid_inputs",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_algorithms.AlgorithmTests.test_radial_stationary_and_receding_objects_have_no_closure",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_algorithms.AlgorithmTests.test_raw_and_smoothed_velocity_produce_known_different_decisions",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.MetricTests.test_duplicate_prediction_is_false_positive",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.MetricTests.test_invalid_truth_rejected",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.MetricTests.test_missing_predictions_reduce_ttc_coverage",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.MetricTests.test_no_collision_and_warmup",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.MetricTests.test_stale_frame_counts_as_missing_detection",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.MetricTests.test_wrong_class_is_fp_and_fn",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.ReplayTests.test_backwards_time_rejected_even_when_ego_is_stale",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.ReplayTests.test_bad_json_and_unknown_config_rejected",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.ReplayTests.test_duplicate_ids_and_empty_scenarios_rejected",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.ReplayTests.test_jsonl_manifest_end_to_end",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.ReplayTests.test_simulation_deterministic",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.ReplayTests.test_small_synthetic_manifest",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.ReplayTests.test_split_is_by_scenario",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_evaluation.ReplayTests.test_tracking_resets_between_scenarios",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_native.NativeTests.test_all_algorithms_match_python_on_seeded_synthetic_scenarios",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_native.NativeTests.test_confidence_roi_and_expiry_match_reference",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_native.NativeTests.test_dashboard_replays_use_cpp_and_preserve_default_results",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_native.NativeTests.test_handles_close_idempotently_and_cannot_be_reused",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_native.NativeTests.test_missing_library_and_unknown_backend_fail_explicitly",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_native.NativeTests.test_replay_metrics_match_for_every_algorithm",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_native.NativeTests.test_stale_ego_and_rejected_lidar_preserve_state",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_native.NativeTests.test_turning_heading_signed_speed_and_lidar_match_python",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.GeometryTests.test_bad_geometry_rejected",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.GeometryTests.test_collision_cases",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.GeometryTests.test_crossing_must_overlap_in_time_on_both_axes",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.GeometryTests.test_projection_rejects_outside_horizon_and_singular",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_association_is_one_to_one",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_causal_ego_interpolation",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_confidence_threshold_and_region",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_duplicate_or_backwards_frame_rejected",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_heading_change_does_not_invent_object_motion",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_heading_rotation",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_input_and_config_validation",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_lidar_is_optional_and_gated",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_lidar_nan_rejected",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_occupancy_warns_during_warmup",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_pedestrian_warning_margin",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_stale_and_future_ego",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_stationary_object_and_ego_compensation",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_pipeline.PipelineTests.test_tracks_expire",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.CollisionReferenceTests.test_10000_random_cases_against_independent_boundary_reference",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.CollisionReferenceTests.test_1000_left_right_reflections_and_unit_scalings",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.CollisionReferenceTests.test_horizon_boundary_is_inclusive",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.CollisionReferenceTests.test_parallel_motion_and_corner_contact",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.CollisionReferenceTests.test_small_nonzero_velocity_can_cross_a_nearby_boundary",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.MetricIntegrityTests.test_empty_metrics_have_no_invented_accuracy",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.MetricIntegrityTests.test_invalid_predictions_are_rejected_before_any_counter_changes",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.MetricIntegrityTests.test_iou_symmetry_disjoint_touching_and_translation",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.MetricIntegrityTests.test_iou_threshold_is_inclusive",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.MetricIntegrityTests.test_multiple_ground_truth_objects_cannot_share_prediction",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.MetricIntegrityTests.test_report_is_a_snapshot",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.MetricIntegrityTests.test_rmse_and_mae_have_independent_known_answers",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.ReplayIsolationTests.test_metrics_invariant_to_scenario_order",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.ReplayIsolationTests.test_nonselected_splits_are_not_opened",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.TrackingRegressionTests.test_1000_global_coordinate_rotations_and_translations_preserve_ttc",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.TrackingRegressionTests.test_crossing_pedestrian_warns_with_stationary_ego",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.TrackingRegressionTests.test_faster_leading_object_is_receding",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.TrackingRegressionTests.test_invalid_lidar_does_not_consume_frame_or_delete_tracks",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.TrackingRegressionTests.test_lidar_assignment_uses_nearest_pair_independent_of_detection_order",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.TrackingRegressionTests.test_reverse_truck_predicts_rear_impact",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.TrackingRegressionTests.test_short_detection_gap_recovers_identity_without_ghost_warning",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.TrackingRegressionTests.test_unrelated_lidar_is_not_fused",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_robustness.TrackingRegressionTests.test_warning_threshold_edges",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_rosbag_contract.RosbagContractTests.test_duplicate_annotation_fails",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_rosbag_contract.RosbagContractTests.test_duplicate_image_header_time_fails",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_rosbag_contract.RosbagContractTests.test_missing_annotation_fails",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_rosbag_contract.RosbagContractTests.test_missing_causal_odometry_fails",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_rosbag_contract.RosbagContractTests.test_unmatched_annotation_fails",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_rosbag_contract.RosbagContractTests.test_uses_causal_header_time_not_record_order_or_future_ego",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_validation_report.ValidationReportTests.test_multiple_failed_subtests_count_as_one_failed_test_case",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_validation_report.ValidationReportTests.test_skips_are_recorded_with_reason_and_never_counted_as_passes",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_validation_report.ValidationReportTests.test_source_change_changes_the_evidence_fingerprint",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_camera_filter",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_dangling_labels_and_bad_context_fail",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_duplicate_image_and_box_ids_fail",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_empty_image_buffer_has_a_consistent_validation_error",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_excluded_sign_label_still_requires_a_corresponding_image",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_frame_cap",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_frame_cap_across_segments_counts_segments_not_images",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_inspect_cli",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_invalid_camera_enum_is_not_silently_coerced",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_invalid_image_bytes_fail",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_invalid_or_missing_pairs_fail",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_missing_parquet_column_rejected",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_parquet_join_and_empty_image_are_retained",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_real_decoder_benchmark_contract_without_model",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_unknown_box_enum_is_not_silently_excluded",
+        "outcome": "passed"
+      },
+      {
+        "id": "test_waymo.WaymoTests.test_vehicle_and_cyclist_mapping_and_sign_exclusion",
+        "outcome": "passed"
+      }
+    ]
+  },
+  "test_log": "test_degenerate_calibration_rejected (test_adapters.CalibrationTests.test_degenerate_calibration_rejected) ... ok\ntest_fit_measured_correspondences (test_adapters.CalibrationTests.test_fit_measured_correspondences) ... ok\ntest_classifier_mapping (test_adapters.CameraTests.test_classifier_mapping) ... ok\ntest_detector_adapter_projection_and_truncation (test_adapters.CameraTests.test_detector_adapter_projection_and_truncation) ... ok\ntest_missing_weights_fail_before_optional_import (test_adapters.CameraTests.test_missing_weights_fail_before_optional_import) ... ok\ntest_bad_frames_quaternion_and_timestamp (test_adapters.OdometryTests.test_bad_frames_quaternion_and_timestamp) ... ok\ntest_timestamp_heading_and_reverse_speed (test_adapters.OdometryTests.test_timestamp_heading_and_reverse_speed) ... ok\ntest_all_algorithms_require_motion_observations_and_fresh_ego (test_algorithms.AlgorithmTests.test_all_algorithms_require_motion_observations_and_fresh_ego) ... ok\ntest_dashboard_contains_actual_algorithm_outputs_with_shared_inputs (test_algorithms.AlgorithmTests.test_dashboard_contains_actual_algorithm_outputs_with_shared_inputs) ... ok\ntest_fusion_and_algorithm_selection_are_independent (test_algorithms.AlgorithmTests.test_fusion_and_algorithm_selection_are_independent) ... ok\ntest_immediate_occupancy_is_zero_for_every_algorithm (test_algorithms.AlgorithmTests.test_immediate_occupancy_is_zero_for_every_algorithm) ... ok\ntest_invalid_algorithm_cannot_silently_fall_back (test_algorithms.AlgorithmTests.test_invalid_algorithm_cannot_silently_fall_back) ... ok\ntest_offline_replay_records_the_selected_algorithm (test_algorithms.AlgorithmTests.test_offline_replay_records_the_selected_algorithm) ... ok\ntest_radial_baseline_can_warn_on_a_geometric_near_miss (test_algorithms.AlgorithmTests.test_radial_baseline_can_warn_on_a_geometric_near_miss) ... ok\ntest_radial_horizon_is_enforced (test_algorithms.AlgorithmTests.test_radial_horizon_is_enforced) ... ok\ntest_radial_matches_analytical_head_on_clearance_time (test_algorithms.AlgorithmTests.test_radial_matches_analytical_head_on_clearance_time) ... ok\ntest_radial_rejects_invalid_inputs (test_algorithms.AlgorithmTests.test_radial_rejects_invalid_inputs) ... ok\ntest_radial_stationary_and_receding_objects_have_no_closure (test_algorithms.AlgorithmTests.test_radial_stationary_and_receding_objects_have_no_closure) ... ok\ntest_raw_and_smoothed_velocity_produce_known_different_decisions (test_algorithms.AlgorithmTests.test_raw_and_smoothed_velocity_produce_known_different_decisions) ... ok\ntest_duplicate_prediction_is_false_positive (test_evaluation.MetricTests.test_duplicate_prediction_is_false_positive) ... ok\ntest_invalid_truth_rejected (test_evaluation.MetricTests.test_invalid_truth_rejected) ... ok\ntest_missing_predictions_reduce_ttc_coverage (test_evaluation.MetricTests.test_missing_predictions_reduce_ttc_coverage) ... ok\ntest_no_collision_and_warmup (test_evaluation.MetricTests.test_no_collision_and_warmup) ... ok\ntest_stale_frame_counts_as_missing_detection (test_evaluation.MetricTests.test_stale_frame_counts_as_missing_detection) ... ok\ntest_wrong_class_is_fp_and_fn (test_evaluation.MetricTests.test_wrong_class_is_fp_and_fn) ... ok\ntest_backwards_time_rejected_even_when_ego_is_stale (test_evaluation.ReplayTests.test_backwards_time_rejected_even_when_ego_is_stale) ... ok\ntest_bad_json_and_unknown_config_rejected (test_evaluation.ReplayTests.test_bad_json_and_unknown_config_rejected) ... ok\ntest_duplicate_ids_and_empty_scenarios_rejected (test_evaluation.ReplayTests.test_duplicate_ids_and_empty_scenarios_rejected) ... ok\ntest_jsonl_manifest_end_to_end (test_evaluation.ReplayTests.test_jsonl_manifest_end_to_end) ... ok\ntest_simulation_deterministic (test_evaluation.ReplayTests.test_simulation_deterministic) ... ok\ntest_small_synthetic_manifest (test_evaluation.ReplayTests.test_small_synthetic_manifest) ... ok\ntest_split_is_by_scenario (test_evaluation.ReplayTests.test_split_is_by_scenario) ... ok\ntest_tracking_resets_between_scenarios (test_evaluation.ReplayTests.test_tracking_resets_between_scenarios) ... ok\ntest_all_algorithms_match_python_on_seeded_synthetic_scenarios (test_native.NativeTests.test_all_algorithms_match_python_on_seeded_synthetic_scenarios) ... ok\ntest_confidence_roi_and_expiry_match_reference (test_native.NativeTests.test_confidence_roi_and_expiry_match_reference) ... ok\ntest_dashboard_replays_use_cpp_and_preserve_default_results (test_native.NativeTests.test_dashboard_replays_use_cpp_and_preserve_default_results) ... ok\ntest_handles_close_idempotently_and_cannot_be_reused (test_native.NativeTests.test_handles_close_idempotently_and_cannot_be_reused) ... ok\ntest_missing_library_and_unknown_backend_fail_explicitly (test_native.NativeTests.test_missing_library_and_unknown_backend_fail_explicitly) ... ok\ntest_replay_metrics_match_for_every_algorithm (test_native.NativeTests.test_replay_metrics_match_for_every_algorithm) ... ok\ntest_stale_ego_and_rejected_lidar_preserve_state (test_native.NativeTests.test_stale_ego_and_rejected_lidar_preserve_state) ... ok\ntest_turning_heading_signed_speed_and_lidar_match_python (test_native.NativeTests.test_turning_heading_signed_speed_and_lidar_match_python) ... ok\ntest_bad_geometry_rejected (test_pipeline.GeometryTests.test_bad_geometry_rejected) ... ok\ntest_collision_cases (test_pipeline.GeometryTests.test_collision_cases) ... ok\ntest_crossing_must_overlap_in_time_on_both_axes (test_pipeline.GeometryTests.test_crossing_must_overlap_in_time_on_both_axes) ... ok\ntest_projection_rejects_outside_horizon_and_singular (test_pipeline.GeometryTests.test_projection_rejects_outside_horizon_and_singular) ... ok\ntest_association_is_one_to_one (test_pipeline.PipelineTests.test_association_is_one_to_one) ... ok\ntest_causal_ego_interpolation (test_pipeline.PipelineTests.test_causal_ego_interpolation) ... ok\ntest_confidence_threshold_and_region (test_pipeline.PipelineTests.test_confidence_threshold_and_region) ... ok\ntest_duplicate_or_backwards_frame_rejected (test_pipeline.PipelineTests.test_duplicate_or_backwards_frame_rejected) ... ok\ntest_heading_change_does_not_invent_object_motion (test_pipeline.PipelineTests.test_heading_change_does_not_invent_object_motion) ... ok\ntest_heading_rotation (test_pipeline.PipelineTests.test_heading_rotation) ... ok\ntest_input_and_config_validation (test_pipeline.PipelineTests.test_input_and_config_validation) ... ok\ntest_lidar_is_optional_and_gated (test_pipeline.PipelineTests.test_lidar_is_optional_and_gated) ... ok\ntest_lidar_nan_rejected (test_pipeline.PipelineTests.test_lidar_nan_rejected) ... ok\ntest_occupancy_warns_during_warmup (test_pipeline.PipelineTests.test_occupancy_warns_during_warmup) ... ok\ntest_pedestrian_warning_margin (test_pipeline.PipelineTests.test_pedestrian_warning_margin) ... ok\ntest_stale_and_future_ego (test_pipeline.PipelineTests.test_stale_and_future_ego) ... ok\ntest_stationary_object_and_ego_compensation (test_pipeline.PipelineTests.test_stationary_object_and_ego_compensation) ... ok\ntest_tracks_expire (test_pipeline.PipelineTests.test_tracks_expire) ... ok\ntest_10000_random_cases_against_independent_boundary_reference (test_robustness.CollisionReferenceTests.test_10000_random_cases_against_independent_boundary_reference) ... ok\ntest_1000_left_right_reflections_and_unit_scalings (test_robustness.CollisionReferenceTests.test_1000_left_right_reflections_and_unit_scalings) ... ok\ntest_horizon_boundary_is_inclusive (test_robustness.CollisionReferenceTests.test_horizon_boundary_is_inclusive) ... ok\ntest_parallel_motion_and_corner_contact (test_robustness.CollisionReferenceTests.test_parallel_motion_and_corner_contact) ... ok\ntest_small_nonzero_velocity_can_cross_a_nearby_boundary (test_robustness.CollisionReferenceTests.test_small_nonzero_velocity_can_cross_a_nearby_boundary) ... ok\ntest_empty_metrics_have_no_invented_accuracy (test_robustness.MetricIntegrityTests.test_empty_metrics_have_no_invented_accuracy) ... ok\ntest_invalid_predictions_are_rejected_before_any_counter_changes (test_robustness.MetricIntegrityTests.test_invalid_predictions_are_rejected_before_any_counter_changes) ... ok\ntest_iou_symmetry_disjoint_touching_and_translation (test_robustness.MetricIntegrityTests.test_iou_symmetry_disjoint_touching_and_translation) ... ok\ntest_iou_threshold_is_inclusive (test_robustness.MetricIntegrityTests.test_iou_threshold_is_inclusive) ... ok\ntest_multiple_ground_truth_objects_cannot_share_prediction (test_robustness.MetricIntegrityTests.test_multiple_ground_truth_objects_cannot_share_prediction) ... ok\ntest_report_is_a_snapshot (test_robustness.MetricIntegrityTests.test_report_is_a_snapshot) ... ok\ntest_rmse_and_mae_have_independent_known_answers (test_robustness.MetricIntegrityTests.test_rmse_and_mae_have_independent_known_answers) ... ok\ntest_metrics_invariant_to_scenario_order (test_robustness.ReplayIsolationTests.test_metrics_invariant_to_scenario_order) ... ok\ntest_nonselected_splits_are_not_opened (test_robustness.ReplayIsolationTests.test_nonselected_splits_are_not_opened) ... ok\ntest_1000_global_coordinate_rotations_and_translations_preserve_ttc (test_robustness.TrackingRegressionTests.test_1000_global_coordinate_rotations_and_translations_preserve_ttc) ... ok\ntest_crossing_pedestrian_warns_with_stationary_ego (test_robustness.TrackingRegressionTests.test_crossing_pedestrian_warns_with_stationary_ego) ... ok\ntest_faster_leading_object_is_receding (test_robustness.TrackingRegressionTests.test_faster_leading_object_is_receding) ... ok\ntest_invalid_lidar_does_not_consume_frame_or_delete_tracks (test_robustness.TrackingRegressionTests.test_invalid_lidar_does_not_consume_frame_or_delete_tracks) ... ok\ntest_lidar_assignment_uses_nearest_pair_independent_of_detection_order (test_robustness.TrackingRegressionTests.test_lidar_assignment_uses_nearest_pair_independent_of_detection_order) ... ok\ntest_reverse_truck_predicts_rear_impact (test_robustness.TrackingRegressionTests.test_reverse_truck_predicts_rear_impact) ... ok\ntest_short_detection_gap_recovers_identity_without_ghost_warning (test_robustness.TrackingRegressionTests.test_short_detection_gap_recovers_identity_without_ghost_warning) ... ok\ntest_unrelated_lidar_is_not_fused (test_robustness.TrackingRegressionTests.test_unrelated_lidar_is_not_fused) ... ok\ntest_warning_threshold_edges (test_robustness.TrackingRegressionTests.test_warning_threshold_edges) ... ok\ntest_duplicate_annotation_fails (test_rosbag_contract.RosbagContractTests.test_duplicate_annotation_fails) ... ok\ntest_duplicate_image_header_time_fails (test_rosbag_contract.RosbagContractTests.test_duplicate_image_header_time_fails) ... ok\ntest_missing_annotation_fails (test_rosbag_contract.RosbagContractTests.test_missing_annotation_fails) ... ok\ntest_missing_causal_odometry_fails (test_rosbag_contract.RosbagContractTests.test_missing_causal_odometry_fails) ... ok\ntest_unmatched_annotation_fails (test_rosbag_contract.RosbagContractTests.test_unmatched_annotation_fails) ... ok\ntest_uses_causal_header_time_not_record_order_or_future_ego (test_rosbag_contract.RosbagContractTests.test_uses_causal_header_time_not_record_order_or_future_ego) ... ok\ntest_multiple_failed_subtests_count_as_one_failed_test_case (test_validation_report.ValidationReportTests.test_multiple_failed_subtests_count_as_one_failed_test_case) ... ok\ntest_skips_are_recorded_with_reason_and_never_counted_as_passes (test_validation_report.ValidationReportTests.test_skips_are_recorded_with_reason_and_never_counted_as_passes) ... ok\ntest_source_change_changes_the_evidence_fingerprint (test_validation_report.ValidationReportTests.test_source_change_changes_the_evidence_fingerprint) ... ok\ntest_camera_filter (test_waymo.WaymoTests.test_camera_filter) ... ok\ntest_dangling_labels_and_bad_context_fail (test_waymo.WaymoTests.test_dangling_labels_and_bad_context_fail) ... ok\ntest_duplicate_image_and_box_ids_fail (test_waymo.WaymoTests.test_duplicate_image_and_box_ids_fail) ... ok\ntest_empty_image_buffer_has_a_consistent_validation_error (test_waymo.WaymoTests.test_empty_image_buffer_has_a_consistent_validation_error) ... ok\ntest_excluded_sign_label_still_requires_a_corresponding_image (test_waymo.WaymoTests.test_excluded_sign_label_still_requires_a_corresponding_image) ... ok\ntest_frame_cap (test_waymo.WaymoTests.test_frame_cap) ... ok\ntest_frame_cap_across_segments_counts_segments_not_images (test_waymo.WaymoTests.test_frame_cap_across_segments_counts_segments_not_images) ... ok\ntest_inspect_cli (test_waymo.WaymoTests.test_inspect_cli) ... ok\ntest_invalid_camera_enum_is_not_silently_coerced (test_waymo.WaymoTests.test_invalid_camera_enum_is_not_silently_coerced) ... ok\ntest_invalid_image_bytes_fail (test_waymo.WaymoTests.test_invalid_image_bytes_fail) ... ok\ntest_invalid_or_missing_pairs_fail (test_waymo.WaymoTests.test_invalid_or_missing_pairs_fail) ... ok\ntest_missing_parquet_column_rejected (test_waymo.WaymoTests.test_missing_parquet_column_rejected) ... ok\ntest_parquet_join_and_empty_image_are_retained (test_waymo.WaymoTests.test_parquet_join_and_empty_image_are_retained) ... ok\ntest_real_decoder_benchmark_contract_without_model (test_waymo.WaymoTests.test_real_decoder_benchmark_contract_without_model) ... ok\ntest_unknown_box_enum_is_not_silently_excluded (test_waymo.WaymoTests.test_unknown_box_enum_is_not_silently_excluded) ... ok\ntest_vehicle_and_cyclist_mapping_and_sign_exclusion (test_waymo.WaymoTests.test_vehicle_and_cyclist_mapping_and_sign_exclusion) ... ok\n\n----------------------------------------------------------------------\nRan 107 tests in 1.101s\n\nOK\n",
+  "replays": {
+    "small_test_split": {
+      "schema_version": 1,
+      "software_version": "0.1.0",
+      "source": "synthetic_observations",
+      "algorithm": "footprint",
+      "algorithm_description": "Uses smoothed relative motion to predict entry into the expanded truck footprint. Default estimator.",
+      "backend": "cpp",
+      "synthetic": true,
+      "split": "test",
+      "split_policy": "sha256(scenario_id)[:4] % 100: train<70, validation<80, test>=80",
+      "scenarios_in_pool": 200,
+      "scenarios_evaluated": 38,
+      "pool_ids_sha256": "64f47c544677236a4c453757d58fd41ab77d904ef4db24c82fd5f6f4eb3e91ec",
+      "config": {
+        "vehicle_length_m": 8.0,
+        "vehicle_width_m": 2.5,
+        "max_ego_age_s": 0.2,
+        "track_timeout_s": 0.7,
+        "association_gate_m": 2.5,
+        "velocity_alpha": 0.6,
+        "min_confidence": 0.35,
+        "horizon_s": 8.0,
+        "critical_s": 1.5,
+        "warning_s": 3.0,
+        "caution_s": 5.0,
+        "pedestrian_margin_s": 0.5,
+        "lidar_gate_m": 1.5,
+        "lidar_weight": 0.7,
+        "roi_x_min": -10.0,
+        "roi_x_max": 25.0,
+        "roi_y_min": -6.0,
+        "roi_y_max": 6.0
+      },
+      "elapsed_s": 0.013656999974045902,
+      "metrics": {
+        "frames": 456,
+        "stale_ego_frames": 0,
+        "iou_threshold": 0.5,
+        "true_positives": 425,
+        "false_positives": 9,
+        "false_negatives": 31,
+        "precision": 0.9792626728110599,
+        "recall": 0.9320175438596491,
+        "f1": 0.9550561797752809,
+        "per_class_counts": {
+          "pedestrian": {
+            "tp": 153,
+            "fp": 0,
+            "fn": 15
+          },
+          "vehicle": {
+            "tp": 158,
+            "fp": 0,
+            "fn": 10
+          },
+          "other": {
+            "tp": 114,
+            "fp": 9,
+            "fn": 6
+          }
+        },
+        "ttc_mae_ms": 669.9600093170735,
+        "ttc_rmse_ms": 1103.1642127282607,
+        "ttc_evaluated_pairs": 190,
+        "ground_truth_collision_objects": 252,
+        "ttc_coverage": 0.753968253968254,
+        "missed_collision_objects": 62,
+        "false_collision_objects": 12
+      },
+      "limitations": [
+        "Constant velocity and fixed instantaneous heading; no acceleration or turn prediction.",
+        "TTC MAE uses matched finite pairs; inspect coverage and missed collisions together.",
+        "Artificial boxes and noisy ground-plane observations; no images, ML inference, or real rosbags."
+      ],
+      "manifest_sha256": "b64d83ecbfa0017b9762860f0d1e07c80e98744a8a55bee05e44508a2a7736c3"
+    },
+    "stress_all": {
+      "schema_version": 1,
+      "software_version": "0.1.0",
+      "source": "synthetic_observations",
+      "algorithm": "footprint",
+      "algorithm_description": "Uses smoothed relative motion to predict entry into the expanded truck footprint. Default estimator.",
+      "backend": "cpp",
+      "synthetic": true,
+      "split": "all",
+      "split_policy": "sha256(scenario_id)[:4] % 100: train<70, validation<80, test>=80",
+      "scenarios_in_pool": 100000,
+      "scenarios_evaluated": 100000,
+      "pool_ids_sha256": "0ff95a9e325f49590e0be5d14790d7e8e9cec769aeca902a287eab5d09794823",
+      "config": {
+        "vehicle_length_m": 8.0,
+        "vehicle_width_m": 2.5,
+        "max_ego_age_s": 0.2,
+        "track_timeout_s": 0.7,
+        "association_gate_m": 2.5,
+        "velocity_alpha": 0.6,
+        "min_confidence": 0.35,
+        "horizon_s": 8.0,
+        "critical_s": 1.5,
+        "warning_s": 3.0,
+        "caution_s": 5.0,
+        "pedestrian_margin_s": 0.5,
+        "lidar_gate_m": 1.5,
+        "lidar_weight": 0.7,
+        "roi_x_min": -10.0,
+        "roi_x_max": 25.0,
+        "roi_y_min": -6.0,
+        "roi_y_max": 6.0
+      },
+      "elapsed_s": 31.664560292032547,
+      "metrics": {
+        "frames": 1200000,
+        "stale_ego_frames": 0,
+        "iou_threshold": 0.5,
+        "true_positives": 1104163,
+        "false_positives": 24106,
+        "false_negatives": 95837,
+        "precision": 0.9786345277588944,
+        "recall": 0.9201358333333334,
+        "f1": 0.9484840454432026,
+        "per_class_counts": {
+          "pedestrian": {
+            "tp": 370708,
+            "fp": 0,
+            "fn": 32324
+          },
+          "vehicle": {
+            "tp": 365653,
+            "fp": 0,
+            "fn": 31835
+          },
+          "other": {
+            "tp": 367802,
+            "fp": 24106,
+            "fn": 31678
+          }
+        },
+        "ttc_mae_ms": 449.5474097781787,
+        "ttc_rmse_ms": 789.6944219289117,
+        "ttc_evaluated_pairs": 465412,
+        "ground_truth_collision_objects": 598248,
+        "ttc_coverage": 0.7779583049170243,
+        "missed_collision_objects": 132836,
+        "false_collision_objects": 21735
+      },
+      "limitations": [
+        "Constant velocity and fixed instantaneous heading; no acceleration or turn prediction.",
+        "TTC MAE uses matched finite pairs; inspect coverage and missed collisions together.",
+        "Artificial boxes and noisy ground-plane observations; no images, ML inference, or real rosbags."
+      ],
+      "manifest_sha256": "0c4b84571680839f5efee2edffb1c063c68587aa7d9aaba90ed8c61dc4c39c1a"
+    },
+    "heldout_synthetic": {
+      "schema_version": 1,
+      "software_version": "0.1.0",
+      "source": "synthetic_observations",
+      "algorithm": "footprint",
+      "algorithm_description": "Uses smoothed relative motion to predict entry into the expanded truck footprint. Default estimator.",
+      "backend": "cpp",
+      "synthetic": true,
+      "split": "test",
+      "split_policy": "sha256(scenario_id)[:4] % 100: train<70, validation<80, test>=80",
+      "scenarios_in_pool": 100000,
+      "scenarios_evaluated": 20018,
+      "pool_ids_sha256": "0ff95a9e325f49590e0be5d14790d7e8e9cec769aeca902a287eab5d09794823",
+      "config": {
+        "vehicle_length_m": 8.0,
+        "vehicle_width_m": 2.5,
+        "max_ego_age_s": 0.2,
+        "track_timeout_s": 0.7,
+        "association_gate_m": 2.5,
+        "velocity_alpha": 0.6,
+        "min_confidence": 0.35,
+        "horizon_s": 8.0,
+        "critical_s": 1.5,
+        "warning_s": 3.0,
+        "caution_s": 5.0,
+        "pedestrian_margin_s": 0.5,
+        "lidar_gate_m": 1.5,
+        "lidar_weight": 0.7,
+        "roi_x_min": -10.0,
+        "roi_x_max": 25.0,
+        "roi_y_min": -6.0,
+        "roi_y_max": 6.0
+      },
+      "elapsed_s": 6.520128500007559,
+      "metrics": {
+        "frames": 240216,
+        "stale_ego_frames": 0,
+        "iou_threshold": 0.5,
+        "true_positives": 220890,
+        "false_positives": 4741,
+        "false_negatives": 19326,
+        "precision": 0.9789878163904783,
+        "recall": 0.9195474073333999,
+        "f1": 0.9483371149755178,
+        "per_class_counts": {
+          "pedestrian": {
+            "tp": 73611,
+            "fp": 0,
+            "fn": 6573
+          },
+          "vehicle": {
+            "tp": 74490,
+            "fp": 0,
+            "fn": 6462
+          },
+          "other": {
+            "tp": 72789,
+            "fp": 4741,
+            "fn": 6291
+          }
+        },
+        "ttc_mae_ms": 457.31617153667577,
+        "ttc_rmse_ms": 798.5742935708887,
+        "ttc_evaluated_pairs": 93221,
+        "ground_truth_collision_objects": 119916,
+        "ttc_coverage": 0.7773858367523934,
+        "missed_collision_objects": 26695,
+        "false_collision_objects": 4236
+      },
+      "limitations": [
+        "Constant velocity and fixed instantaneous heading; no acceleration or turn prediction.",
+        "TTC MAE uses matched finite pairs; inspect coverage and missed collisions together.",
+        "Artificial boxes and noisy ground-plane observations; no images, ML inference, or real rosbags."
+      ],
+      "manifest_sha256": "0c4b84571680839f5efee2edffb1c063c68587aa7d9aaba90ed8c61dc4c39c1a"
+    }
+  },
+  "replay_backend": "cpp",
+  "elapsed_s": 39.95341837499291,
+  "not_evaluated": [
+    "Real camera detection accuracy or inference latency",
+    "Real Waymo dataset performance",
+    "Native ROS 2 runtime / DDS / rosbag transport",
+    "Real-world TTC accuracy",
+    "Hardware cost or vehicle deployment"
+  ],
+  "coverage_percent": null,
+  "evidence_note": "Software and fixture tests plus synthetic observation replays only. Test counts are not coverage or real-data accuracy."
+}

@@ -1,0 +1,13 @@
+{
+  "note": "ARTIFICIAL affine fixture for testing the calibration command. Replace every point with measured data before camera use.",
+  "image_width": 1280,
+  "image_height": 720,
+  "max_range_m": 50.0,
+  "points": [
+    {"pixel": [200, 300], "ground_m": [15, 4]},
+    {"pixel": [1000, 300], "ground_m": [15, -4]},
+    {"pixel": [200, 600], "ground_m": [3, 4]},
+    {"pixel": [1000, 600], "ground_m": [3, -4]},
+    {"pixel": [600, 450], "ground_m": [9, 0]}
+  ]
+}

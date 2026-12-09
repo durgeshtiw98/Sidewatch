@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "kind": "synthetic",
+  "scenario_count": 100000,
+  "seed": 42
+}

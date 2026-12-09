@@ -1,0 +1,3 @@
+# Optional: local Perception v2 Parquet input and real camera inference.
+-r requirements-camera.txt
+pyarrow>=15

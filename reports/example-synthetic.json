@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "software_version": "0.1.0",
+  "source": "synthetic_observations",
+  "synthetic": true,
+  "split": "test",
+  "split_policy": "sha256(scenario_id)[:4] % 100: train<70, validation<80, test>=80",
+  "scenarios_in_pool": 200,
+  "scenarios_evaluated": 38,
+  "pool_ids_sha256": "64f47c544677236a4c453757d58fd41ab77d904ef4db24c82fd5f6f4eb3e91ec",
+  "config": {
+    "vehicle_length_m": 8.0,
+    "vehicle_width_m": 2.5,
+    "max_ego_age_s": 0.2,
+    "track_timeout_s": 0.7,
+    "association_gate_m": 2.5,
+    "velocity_alpha": 0.6,
+    "min_confidence": 0.35,
+    "horizon_s": 8.0,
+    "critical_s": 1.5,
+    "warning_s": 3.0,
+    "caution_s": 5.0,
+    "pedestrian_margin_s": 0.5,
+    "lidar_gate_m": 1.5,
+    "lidar_weight": 0.7,
+    "roi_x_min": -10.0,
+    "roi_x_max": 25.0,
+    "roi_y_min": -6.0,
+    "roi_y_max": 6.0
+  },
+  "elapsed_s": 0.01283483300358057,
+  "metrics": {
+    "frames": 456,
+    "stale_ego_frames": 0,
+    "iou_threshold": 0.5,
+    "true_positives": 425,
+    "false_positives": 9,
+    "false_negatives": 31,
+    "precision": 0.9792626728110599,
+    "recall": 0.9320175438596491,
+    "f1": 0.9550561797752809,
+    "per_class_counts": {
+      "pedestrian": {
+        "tp": 153,
+        "fp": 0,
+        "fn": 15
+      },
+      "vehicle": {
+        "tp": 158,
+        "fp": 0,
+        "fn": 10
+      },
+      "other": {
+        "tp": 114,
+        "fp": 9,
+        "fn": 6
+      }
+    },
+    "ttc_mae_ms": 669.9600093170734,
+    "ttc_rmse_ms": 1103.1642127282616,
+    "ttc_evaluated_pairs": 190,
+    "ground_truth_collision_objects": 252,
+    "ttc_coverage": 0.753968253968254,
+    "missed_collision_objects": 62,
+    "false_collision_objects": 12
+  },
+  "limitations": [
+    "Constant velocity and fixed instantaneous heading; no acceleration or turn prediction.",
+    "TTC MAE uses matched finite pairs; inspect coverage and missed collisions together.",
+    "Artificial boxes and noisy ground-plane observations; no images, ML inference, or real rosbags."
+  ],
+  "manifest_sha256": "b64d83ecbfa0017b9762860f0d1e07c80e98744a8a55bee05e44508a2a7736c3"
+}

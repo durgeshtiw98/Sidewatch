@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple simulated blind-spot replay with Python collision estimates and a Chart.js TTC plot.">
+  <title>Sidewatch | Simulation lab</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/vendor/chart.umd.min.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to simulation</a>
+  <header class="header"><a class="brand" href="./"><img src="assets/mark.svg" alt="" width="32" height="32">Sidewatch<span>Simulation lab</span></a><span class="badge">Simulated data</span></header>
+  <main id="main">
+    <div class="heading"><div><h1>Blind-spot simulation</h1><p>Choose a scenario, play it, and inspect the collision estimate.</p></div><a class="report-link" href="data/validation.json" download="blindspot-validation.json">Download validation report</a></div>
+    <p id="load-error" class="error" role="alert" hidden></p>
+    <section class="controls" aria-label="Simulation settings"><label class="select-control">Scenario<select id="scenario-select" aria-label="Scenario"><option>Loading scenarios…</option></select></label><label class="select-control">TTC algorithm<select id="algorithm-select" aria-label="TTC algorithm" aria-describedby="algorithm-description"><option>Loading algorithms…</option></select></label><label class="check-control"><input id="fusion-toggle" type="checkbox">Use optional LiDAR fusion</label><button id="reset-button" class="secondary">Reset replay</button><p id="algorithm-description" class="algorithm-description"></p></section>
+    <div id="view-replay" class="replay-grid">
+      <div class="replay-column">
+        <section class="card scene-card" aria-labelledby="scene-title"><div class="card-heading"><h2 id="scene-title">Surround view</h2><span>Top-down · metres</span></div><div class="scene-stage"><canvas id="scene" role="img" aria-label="Simulated top-down truck and surrounding objects"></canvas><span id="scene-state" class="scene-tag">Paused</span><div class="scene-legend"><span><i class="legend truck"></i>Truck</span><span><i class="legend object"></i>Observation</span><span><i class="legend reference"></i>Reference</span></div></div><div class="playback"><button id="play-button" class="primary" aria-label="Play replay">Play</button><output id="replay-time">00:01.2</output><input id="timeline" type="range" min="0" max="80" value="12" step="1" aria-label="Replay frame"><span class="duration">00:08.0</span></div><p id="scene-description" class="scene-description">Loading simulation…</p></section>
+        <section class="card chart-card" aria-labelledby="chart-title"><div class="card-heading"><h2 id="chart-title">Time to collision</h2><span id="chart-object">Primary object</span></div><div class="chart-wrap"><canvas id="ttc-chart" role="img" aria-label="Chart.js plot of estimated and reference TTC over the simulated replay"></canvas></div><p class="chart-note">Gaps mean no finite TTC. Reference values come from the simulated trajectories.</p></section>
+      </div>
+      <aside class="telemetry" aria-label="Current frame">
+        <section class="card forecast"><div class="card-heading"><h2>Collision estimate</h2><span id="risk-pill" class="risk-pill">Loading</span></div><div class="readout"><span id="current-ttc">—</span><span id="current-ttc-unit">s</span></div><p id="forecast-explanation">Waiting for simulation data.</p><dl><div><dt>Truck speed</dt><dd><span id="ego-speed">—</span> km/h</dd></div><div><dt>Motion</dt><dd id="ego-motion">—</dd></div><div><dt>Ranging source</dt><dd id="ranging-source">Camera</dd></div><div><dt>Tracking</dt><dd id="tracking-status">—</dd></div><div><dt>Prediction horizon</dt><dd id="horizon">8 seconds</dd></div></dl></section>
+        <section class="card"><div class="card-heading"><h2>Observed objects</h2><span id="object-count">0</span></div><div id="object-list"><p class="empty">Waiting for observations.</p></div></section>
+        <p class="disclosure">This view replays simulated observations. It does not run a live camera, a real LiDAR, or ROS transport.</p>
+      </aside>
+    </div>
+    <details class="validation"><summary>Validation snapshot <span id="validation-summary">Loading saved results…</span></summary><div class="validation-body"><p id="validation-date"></p><dl><div><dt>Tests passed</dt><dd id="validation-tests">—</dd></div><div><dt>Synthetic stress pool</dt><dd id="validation-scenarios">—</dd></div><div><dt>TTC MAE, synthetic test subset</dt><dd id="validation-mae">—</dd></div><div><dt>TTC coverage, same subset</dt><dd id="validation-coverage">—</dd></div></dl><p id="source-match"></p><p>Algorithm selection changes the illustrative scene replay. Saved benchmark figures use the default smoothed footprint estimator.</p><p>These figures describe software tests and generated scenarios. Real-camera accuracy and real-world TTC performance remain unmeasured.</p></div></details>
+    <footer><span id="execution-backend">Python estimates · Chart.js plot · Simulated replay</span><a id="repository-link" hidden target="_blank" rel="noopener noreferrer">Sidewatch on GitHub</a></footer>
+  </main>
+</body>
+</html>

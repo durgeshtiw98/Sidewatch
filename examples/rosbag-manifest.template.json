@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "kind": "rosbag",
+  "scenarios": [
+    {
+      "id": "drive-001",
+      "bag": "../data/drive-001",
+      "storage_id": "sqlite3",
+      "annotations": "../data/drive-001.labels.jsonl",
+      "weights": "../models/detector.pt",
+      "calibration": "../data/camera-calibration.json",
+      "image_topic": "/camera/image_raw",
+      "ego_topic": "/vehicle/odometry",
+      "base_frame": "base_link",
+      "world_frame": "odom",
+      "device": "cpu"
+    }
+  ]
+}

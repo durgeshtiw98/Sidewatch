@@ -1,0 +1,3 @@
+# Patched build tool; native compilation uses the system C++ compiler and CMake.
+setuptools>=84.1.0
+wheel>=0.48

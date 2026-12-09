@@ -1,0 +1,27 @@
+{
+  "dependencies": [
+    {
+      "name": "numpy",
+      "version": "1.26.4",
+      "vulns": []
+    },
+    {
+      "name": "opencv-python",
+      "version": "4.13.0.92",
+      "vulns": []
+    },
+    {
+      "name": "pyarrow",
+      "version": "24.0.0",
+      "vulns": []
+    },
+    {
+      "name": "setuptools",
+      "version": "84.1.0",
+      "vulns": []
+    }
+  ],
+  "fixes": [],
+  "scope": "Exact installed NumPy/OpenCV/PyArrow fixture-test versions and isolated setuptools builder 84.1.0. Camera inference and ROS extras are not installed or audited in this profile.",
+  "native_dependencies": "C++17 standard library only; no downloaded native libraries."
+}
