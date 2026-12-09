@@ -6,6 +6,16 @@ Sidewatch combines object detections with vehicle position, signed speed and hea
 
 **Scope:** a research prototype evaluated on synthetic observations and automated fixtures. No real-camera accuracy, native ROS runtime performance, Indian-road performance, or deployment suitability has been established. The project does not claim 89% detection accuracy or 150 ms TTC error.
 
+## Dashboard screenshots
+
+![Sidewatch dashboard showing a simulated pedestrian crossing and a collision warning](docs/screenshots/sidewatch-dashboard-overview.png)
+
+Simulated pedestrian crossing with scenario controls, a top-down surround view and a time-to-collision warning.
+
+![Sidewatch time-to-collision chart comparing the estimate with the simulated reference](docs/screenshots/sidewatch-ttc-analysis.png)
+
+Estimated TTC compared with the simulated reference, alongside tracked-object details and the validation snapshot.
+
 ## Run the dashboard
 
 Python 3.10+ is required. The default Python path needs no extra packages:
